@@ -1,0 +1,241 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chal Ra Soch (चल र सोच) - The Children's Podcast by Sansar Wagle</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS for a professional look (continued from previous response) */
+        :root {
+            --primary-color: #007bff; /* Blue for professionalism */
+            --secondary-color: #28a745; /* Green for growth/kids */
+            --background-light: #f8f9fa;
+            --text-dark: #343a40;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        .header-top {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+            font-size: 0.9em;
+        }
+        header {
+            background-color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--secondary-color);
+            position: relative; /* For language toggle placement */
+        }
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+        .tagline {
+            color: var(--text-dark);
+            font-weight: 400;
+            margin-top: 0;
+        }
+        nav {
+            text-align: center;
+            background-color: #e9ecef;
+            padding: 10px 0;
+            border-bottom: 1px solid #dee2e6;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--secondary-color);
+        }
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 0;
+        }
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        h2 {
+            color: var(--secondary-color);
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            margin-top: 15px;
+        }
+        .cta-button:hover {
+            background-color: #0056b3;
+        }
+        .contact-info {
+            padding: 20px;
+            background-color: #e6f7ff;
+            border-left: 5px solid var(--primary-color);
+            margin-top: 20px;
+        }
+        .contact-info a {
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        .episode-list {
+            list-style: none;
+            padding: 0;
+        }
+        .episode-list li {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            margin-bottom: 10px;
+            background-color: #fcfcfc;
+            border-radius: 5px;
+        }
+        .episode-list li:last-child {
+            border-bottom: none;
+        }
+        .language-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 10;
+        }
+        .language-toggle button {
+            background-color: var(--secondary-color);
+            border: 1px solid white;
+            color: white;
+            padding: 8px 12px;
+            cursor: pointer;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        .language-toggle button:hover {
+            background-color: #1e7e34;
+        }
+        /* Mobile adjustments */
+        @media (max-width: 768px) {
+            .container { width: 95%; }
+            .language-toggle { top: 10px; right: 10px; }
+            h1 { font-size: 2em; }
+            nav a { margin: 0 8px; font-size: 0.9em; }
+        }
+    </style>
+    <script>
+        // Placeholder JavaScript for basic language switching
+        // In a real application, you would load different content from JSON or a server.
+        function setLanguage(lang) {
+            if (lang === 'ne') {
+                alert('Nepali content is not yet implemented for the full site. Displaying English content.');
+                // Here you would change all text elements to Nepali
+                document.getElementById('site-title').innerText = 'चल र सोच (Chal Ra Soch)';
+                document.getElementById('tagline').innerText = 'युवा मनलाई सोच्न उत्प्रेरित गर्ने पोडकास्ट | सन्सार वाग्ले द्वारा होस्ट गरिएको';
+                // ... and so on for all sections
+            } else {
+                alert('Switching to English content.');
+                document.getElementById('site-title').innerText = 'Chal Ra Soch (चल र सोच)';
+                document.getElementById('tagline').innerText = 'The Thought-Provoking Children\'s Podcast | Hosted by Sansar Wagle';
+                // ... and so on for all sections
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <div class="header-top">
+        **ATTENTION:** This website is automatically **updated with each new episode**!
+    </div>
+
+    <header>
+        <div class="language-toggle">
+            <button onclick="setLanguage('en')">English</button>
+            <button onclick="setLanguage('ne')">Nepali</button>
+        </div>
+        <h1 id="site-title">&#128266; Chal Ra Soch (चल र सोच)</h1>
+        <p class="tagline" id="tagline">The Thought-Provoking Children's Podcast | Hosted by Sansar Wagle</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#episodes">Episodes</a>
+        <a href="#contact">Contact</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSd6mkEaqAKWXOQcD8qe6LLCQU6aMlTp9y7vXKAXNC_PR95O6Q/viewform?usp=dialog" target="_blank">Listener Feedback Form &#128221;</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="home">
+            <h2>&#128640; Welcome to Chal Ra Soch!</h2>
+            <p>Welcome to **Chal Ra Soch**—a fun, curious, and thoughtful podcast **created by children, for children!** We dive into big ideas, funny stories, and fascinating facts that encourage you to **'Move and Think'** about the world around you.</p>
+
+            <p style="text-align: center; margin-top: 30px;">
+                <strong>Click below to listen to our launch episode on YouTube!</strong>
+                <br>
+                <a href="https://youtube.com/@sansar-wagle?si=JO45Yg45YiQN7aqS" target="_blank" class="cta-button">
+                    LISTEN NOW ON YOUTUBE &#9658;
+                </a>
+            </p>
+        </section>
+
+        <section id="episodes">
+            <h2>&#128190; Episode Library</h2>
+            <p>Catch up on all the episodes and join the thinking movement!</p>
+            <ul class="episode-list">
+                <li>
+                    <strong>Episode 1: The Launch! - Special Guest Saraswoti Aryal (Teacher)</strong>
+                    <br>
+                    <small>Available Now on YouTube! A thoughtful conversation about learning and curiosity.</small>
+                    <a href="https://youtube.com/@sansar-wagle?si=JO45Yg45YiQN7aqS" target="_blank" style="margin-left: 15px; color: var(--primary-color);">Listen Now</a>
+                </li>
+                <li>
+                    <strong>Episode 2: Coming Soon...</strong>
+                    <br>
+                    <small>Stay tuned! This section is updated with every new release.</small>
+                </li>
+            </ul>
+        </section>
+
+        <section id="about">
+            <h2>&#128105;&#8205;&#128104;&#8205;&#128103; About the Show</h2>
+            <p><strong>Chal Ra Soch</strong> is dedicated to fostering the natural curiosity of children. Hosted by Sansar Wagle, the podcast provides a safe, engaging space for young contributors to explore diverse topics, from science and history to personal challenges and creativity.</p>
+
+            <h3>The Host: Sansar Wagle</h3>
+            <p>Sansar Wagle leads the production, coordination, and conversations, driven by a passion for creating impactful media that empowers children and encourages positive, critical thinking skills.</p>
+        </section>
+
+        <section id="contact" class="contact-info">
+            <h2>&#128222; Connect with Chal Ra Soch</h2>
+            <p>We welcome your ideas, questions, and feedback!</p>
+            <p>&#9993; **Email:** <a href="mailto:sansarwagle74@gmail.com">sansarwagle74@gmail.com</a></p>
+            <p>&#128222; **Telephone:** <a href="tel:078590659">078590659</a></p>
+            <p>&#128241; **WhatsApp/SMS:** <a href="https://wa.me/9779865509346" target="_blank">9865509346</a></p>
+            <p style="margin-top: 15px;">**Send us your thoughts using our Feedback Form:**</p>
+             <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSd6mkEaqAKWXOQcD8qe6LLCQU6aMlTp9y7vXKAXNC_PR95O6Q/viewform?usp=dialog" target="_blank">Google Listener Feedback Form Link</a></p>
+        </section>
+
+    </div> </body>
+</html>    
